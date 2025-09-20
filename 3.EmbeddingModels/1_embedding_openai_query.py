@@ -1,3 +1,5 @@
+## TO RUN THIS CODE WE HAVE TO PURCHASE THE OPENAI API OTHERWISE WE END UP WITH AN ERROR
+
 from langchain_openai import OpenAIEmbeddings
 from dotenv import load_dotenv
 
